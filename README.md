@@ -31,7 +31,7 @@ install.packages(c("shiny", "DT", "ggplot2", "plotly"))
 1. Open R or RStudio
 2. Set your working directory to this folder:
    ```r
-   setwd("c:/Users/deluigi/Desktop/portal")
+   setwd("c:/Users/username/Desktop/portal")
    ```
 3. Run the app:
    ```r
